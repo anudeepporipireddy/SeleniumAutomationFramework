@@ -1,0 +1,9 @@
+target/
+bin/
+test-output/
+reports/
+Screenshots/
+
+.classpath
+.project
+.settings/

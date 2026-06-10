@@ -1,17 +1,13 @@
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
 
-<suite name="regression Suite">
+<suite name="Automation Suite">
 
-    <test name="regression Tests">
+    <parameter name="browser" value="chrome"/>
 
-        <groups>
-            <run>
-                <include name="regression"/>
-            </run>
-        </groups>
+    <test name="Login Test">
 
         <classes>
-            <class name="practice.Groupsdemo"/>
+            <class name="tests.Logintest"/>
         </classes>
 
     </test>
